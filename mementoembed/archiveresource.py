@@ -160,16 +160,7 @@ class ArchiveResource:
     def collection_name(self):
 
         if self.archive_collection_name == None:
-
-            if self.collection_id:
-
-                aic = aiu.ArchiveItCollection(
-                    collection_id=self.collection_id,
-                    session=self.httpcache,
-                    logger=self.logger
-                    )
-
-                self.archive_collection_name = aic.get_collection_name()
+            pass
 
         return self.archive_collection_name
 
