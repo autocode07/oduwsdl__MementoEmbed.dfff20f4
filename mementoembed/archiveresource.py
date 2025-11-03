@@ -177,13 +177,7 @@ class ArchiveResource:
     def collection_id(self):
 
         if self.archive_collection_id == None:
-
-            for pattern in archive_collection_patterns:
-                m = re.match(pattern, self.urim)
-
-                if m:
-                    self.archive_collection_id = m.group(1)
-                    break
+            pass
 
         return self.archive_collection_id
 
