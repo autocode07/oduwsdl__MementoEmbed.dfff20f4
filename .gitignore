@@ -1,0 +1,13 @@
+.vscode
+*.pyc
+.eggs
+build
+dist
+*.egg-info
+*.log
+.DS_Store
+.web_cache
+*.sqlite
+*.bak
+node_modules
+_build
